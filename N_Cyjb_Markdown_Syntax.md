@@ -1,0 +1,39 @@
+# Cyjb.Markdown.Syntax 命名空间
+ 
+
+Cyjb.Markdown.Syntax 命名空间包含了 Markdown 语法节点。
+
+
+## 类
+&nbsp;<table><tr><th></th><th>类</th><th>说明</th></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_BlockNode">BlockNode</a></td><td>
+表示 Markdown 的块节点。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Break">Break</a></td><td>
+表示 Markdown 的换行。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_CodeBlock">CodeBlock</a></td><td>
+表示 Markdown 的代码段。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_CodeSpan">CodeSpan</a></td><td>
+表示 Markdown 的行内代码段。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Emphasis">Emphasis</a></td><td>
+表示 Markdown 的强调节点。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Heading">Heading</a></td><td>
+表示 Markdown 的标题。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Html">Html</a></td><td>
+表示 Markdown 的行内 HTML 节点。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_HtmlBlock">HtmlBlock</a></td><td>
+表示 Markdown 的 HTML 段。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_InlineNode">InlineNode</a></td><td>
+表示 Markdown 的行内节点。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Link">Link</a></td><td>
+表示 Markdown 的链接。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_LinkDefinition">LinkDefinition</a></td><td>
+表示 Markdown 的链接定义。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_List">List</a></td><td>
+表示 Markdown 的列表。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_ListItem">ListItem</a></td><td>
+表示 Markdown 的列表项。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Literal">Literal</a></td><td>
+表示 Markdown 的文本。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Paragraph">Paragraph</a></td><td>
+表示 Markdown 的段落。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Quote">Quote</a></td><td>
+表示 Markdown 的引用块。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Strikethrough">Strikethrough</a></td><td>
+表示 Markdown 的删除节点。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_Strong">Strong</a></td><td>
+表示 Markdown 的加粗节点。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Markdown_Syntax_ThematicBreak">ThematicBreak</a></td><td>
+表示 Markdown 的分隔线。</td></tr></table>
+
+## 结构
+&nbsp;<table><tr><th></th><th>结构</th><th>说明</th></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_Markdown_Syntax_HtmlAttribute">HtmlAttribute</a></td><td>
+表示 Markdown 的 HTML 标签属性。</td></tr></table>
+
+## 接口
+&nbsp;<table><tr><th></th><th>接口</th><th>说明</th></tr><tr><td>![公共接口](media/pubinterface.gif "公共接口")</td><td><a href="T_Cyjb_Markdown_Syntax_INodeContainer_1">INodeContainer(TNode)</a></td><td>
+表示 Markdown 的容器节点。</td></tr></table>
+
+## 枚举
+&nbsp;<table><tr><th></th><th>枚举</th><th>说明</th></tr><tr><td>![公共枚举](media/pubenumeration.gif "公共枚举")</td><td><a href="T_Cyjb_Markdown_Syntax_ListStyleType">ListStyleType</a></td><td>
+Markdown 列表的样式类型。</td></tr></table>&nbsp;

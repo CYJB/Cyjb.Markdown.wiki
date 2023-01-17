@@ -1,0 +1,26 @@
+# List.Children 属性 
+ 
+
+获取列表项。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Markdown_Syntax">Cyjb.Markdown.Syntax</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public NodeList<ListItem> Children { get; }
+```
+
+
+#### 属性值
+Type: <a href="T_Cyjb_Markdown_NodeList_1">NodeList</a>(<a href="T_Cyjb_Markdown_Syntax_ListItem">ListItem</a>)
+
+#### 实现
+<a href="P_Cyjb_Markdown_Syntax_INodeContainer_1_Children">INodeContainer(TNode).Children</a><br />
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Markdown_Syntax_List">List 类</a><br /><a href="N_Cyjb_Markdown_Syntax">Cyjb.Markdown.Syntax 命名空间</a><br />

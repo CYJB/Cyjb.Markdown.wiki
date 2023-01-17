@@ -1,0 +1,25 @@
+# HtmlRenderer.VisitParagraph 方法 
+ 
+
+访问指定的段落节点。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Markdown_Renderer">Cyjb.Markdown.Renderer</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public override void VisitParagraph(
+	Paragraph node
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>node</dt><dd>Type: <a href="T_Cyjb_Markdown_Syntax_Paragraph">Cyjb.Markdown.Syntax.Paragraph</a><br />要访问的段落节点。</dd></dl>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Markdown_Renderer_HtmlRenderer">HtmlRenderer 类</a><br /><a href="N_Cyjb_Markdown_Renderer">Cyjb.Markdown.Renderer 命名空间</a><br />
