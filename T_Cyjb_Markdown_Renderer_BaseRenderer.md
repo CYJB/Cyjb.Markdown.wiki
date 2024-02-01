@@ -1,0 +1,128 @@
+# BaseRenderer 类
+ 
+
+Markdown 的基础渲染器。
+
+
+## 继承层次
+<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="T_Cyjb_Markdown_SyntaxVisitor">Cyjb.Markdown.SyntaxVisitor</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Markdown_SyntaxWalker">Cyjb.Markdown.SyntaxWalker</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.Markdown.Renderer.BaseRenderer<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Markdown_Renderer_HtmlRenderer">Cyjb.Markdown.Renderer.HtmlRenderer</a><br />
+**Namespace:**&nbsp;<a href="N_Cyjb_Markdown_Renderer">Cyjb.Markdown.Renderer</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.2+f073417ab111e884603147b5dc42e8ccc863a984
+
+## 语法
+
+**C#**<br />
+``` C#
+public abstract class BaseRenderer : SyntaxWalker
+```
+
+The BaseRenderer type exposes the following members.
+
+
+## 构造函数
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer__ctor">BaseRenderer</a></td><td>
+初始化 BaseRenderer 类的新实例。</td></tr></table>&nbsp;
+<a href="#baserenderer-类">Back to Top</a>
+
+## 属性
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Markdown_Renderer_BaseRenderer_OutputEmptyTableHeading">OutputEmptyTableHeading</a></td><td>
+是否输出空的表格标题，默认为 `false`。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Markdown_Renderer_BaseRenderer_SoftBreak">SoftBreak</a></td><td>
+获取或设置软换行的字符，默认为 `\n`。</td></tr></table>&nbsp;
+<a href="#baserenderer-类">Back to Top</a>
+
+## 方法
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_Clear">Clear</a></td><td>
+清除已生成的 HTML 文本。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_DefaultVisit">DefaultVisit</a></td><td>
+提供默认的访问行为。
+ (重写 <a href="M_Cyjb_Markdown_SyntaxWalker_DefaultVisit">SyntaxWalker.DefaultVisit(Node)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)" target="_blank" rel="noopener noreferrer">Equals</a></td><td>
+Determines whether the specified object is equal to the current object.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.finalize#system-object-finalize" target="_blank" rel="noopener noreferrer">Finalize</a></td><td>
+Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_GenerateFootnoteId">GenerateFootnoteId</a></td><td>
+生成指定脚注的标识符。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_GetAltText">GetAltText</a></td><td>
+返回指定节点的 Alt 文本。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gethashcode#system-object-gethashcode" target="_blank" rel="noopener noreferrer">GetHashCode</a></td><td>
+Serves as the default hash function.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>
+Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> of the current instance.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_GetUniqueIdentifier">GetUniqueIdentifier</a></td><td>
+生成唯一的标识符。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.memberwiseclone#system-object-memberwiseclone" target="_blank" rel="noopener noreferrer">MemberwiseClone</a></td><td>
+Creates a shallow copy of the current <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.tostring#system-object-tostring" target="_blank" rel="noopener noreferrer">ToString</a></td><td>
+Returns a string that represents the current object.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_Visit">Visit</a></td><td>
+访问指定的 Markdown 节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitBlockquote">VisitBlockquote</a></td><td>
+访问指定的引用节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitBreak">VisitBreak</a></td><td>
+访问指定的换行节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitCodeBlock">VisitCodeBlock</a></td><td>
+访问指定的代码块节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitCodeSpan">VisitCodeSpan</a></td><td>
+访问指定的行内代码段节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitCustomContainer">VisitCustomContainer</a></td><td>
+访问指定的自定义容器节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitDocument">VisitDocument</a></td><td>
+访问指定的文档节点。
+ (重写 <a href="M_Cyjb_Markdown_SyntaxVisitor_VisitDocument">SyntaxVisitor.VisitDocument(Document)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitEmoji">VisitEmoji</a></td><td>
+访问指定的表情符号节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitEmphasis">VisitEmphasis</a></td><td>
+访问指定的强调节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitFootnote">VisitFootnote</a></td><td>
+访问指定的脚注节点。
+ (重写 <a href="M_Cyjb_Markdown_SyntaxVisitor_VisitFootnote">SyntaxVisitor.VisitFootnote(Footnote)</a>.)</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitFootnoteBackRef">VisitFootnoteBackRef</a></td><td>
+访问脚注的反向引用。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitFootnoteRef">VisitFootnoteRef(FootnoteRef)</a></td><td>
+访问指定的脚注引用节点。
+ (重写 <a href="M_Cyjb_Markdown_SyntaxVisitor_VisitFootnoteRef">SyntaxVisitor.VisitFootnoteRef(FootnoteRef)</a>.)</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitFootnoteRef_1">VisitFootnoteRef(FootnoteRef, FootnoteBackref)</a></td><td>
+访问指定的脚注引用节点。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitHeading">VisitHeading</a></td><td>
+访问指定的标题节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitHtml">VisitHtml</a></td><td>
+访问指定的行内 HTML 节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitHtmlBlock">VisitHtmlBlock</a></td><td>
+访问指定的 HTML 块节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitLink">VisitLink</a></td><td>
+访问指定的链接节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitLinkDefinition">VisitLinkDefinition</a></td><td>
+访问指定的链接定义节点。
+ (重写 <a href="M_Cyjb_Markdown_SyntaxVisitor_VisitLinkDefinition">SyntaxVisitor.VisitLinkDefinition(LinkDefinition)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitList">VisitList</a></td><td>
+访问指定的列表节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitListItem">VisitListItem</a></td><td>
+访问指定的列表项节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitLiteral">VisitLiteral</a></td><td>
+访问指定的文本节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitMathBlock">VisitMathBlock</a></td><td>
+访问指定的数学公式块节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitMathSpan">VisitMathSpan</a></td><td>
+访问指定的行内数学公式节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitParagraph">VisitParagraph</a></td><td>
+访问指定的段落节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitStrikethrough">VisitStrikethrough</a></td><td>
+访问指定的删除节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitStrong">VisitStrong</a></td><td>
+访问指定的加粗节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitTable">VisitTable</a></td><td>
+访问指定的表格。
+ (重写 <a href="M_Cyjb_Markdown_SyntaxVisitor_VisitTable">SyntaxVisitor.VisitTable(Table)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitTableCell">VisitTableCell</a></td><td>
+访问指定的表格单元格。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_VisitTableRow">VisitTableRow</a></td><td>
+访问指定的表格行。
+ (重写 <a href="M_Cyjb_Markdown_SyntaxVisitor_VisitTableRow">SyntaxVisitor.VisitTableRow(TableRow)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitThematicBreak">VisitThematicBreak</a></td><td>
+访问指定的分割线节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_WriteEmptyTableCell">WriteEmptyTableCell</a></td><td>
+写入空的表格单元格，用于补齐表格行缺少的单元格。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_WriteFootnote">WriteFootnote</a></td><td>
+写入脚注节点。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_WriteFootnotes">WriteFootnotes</a></td><td>
+写入脚注段。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_WriteTableBody">WriteTableBody</a></td><td>
+写入表格的内容。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Markdown_Renderer_BaseRenderer_WriteTableHead">WriteTableHead</a></td><td>
+写入表格的头。</td></tr></table>&nbsp;
+<a href="#baserenderer-类">Back to Top</a>
+
+## 字段
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![受保护的字段](media/protfield.gif "受保护的字段")</td><td><a href="F_Cyjb_Markdown_Renderer_BaseRenderer_isInFootnote">isInFootnote</a></td><td>
+当前是否正输出脚注。</td></tr><tr><td>![受保护的字段](media/protfield.gif "受保护的字段")</td><td><a href="F_Cyjb_Markdown_Renderer_BaseRenderer_isTableHeading">isTableHeading</a></td><td>
+当前是否正在输出表格标题。</td></tr><tr><td>![受保护的字段](media/protfield.gif "受保护的字段")</td><td><a href="F_Cyjb_Markdown_Renderer_BaseRenderer_tableAlign">tableAlign</a></td><td>
+当前表格对齐。</td></tr></table>&nbsp;
+<a href="#baserenderer-类">Back to Top</a>
+
+## 参见
+
+
+#### Reference
+<a href="N_Cyjb_Markdown_Renderer">Cyjb.Markdown.Renderer 命名空间</a><br />

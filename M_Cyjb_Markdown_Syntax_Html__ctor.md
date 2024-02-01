@@ -3,7 +3,7 @@
 
 使用指定的 HTML 节点类型、内容和文本范围初始化 <a href="T_Cyjb_Markdown_Syntax_Html">Html</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Markdown_Syntax">Cyjb.Markdown.Syntax</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Markdown_Syntax">Cyjb.Markdown.Syntax</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.2+f073417ab111e884603147b5dc42e8ccc863a984
 
 ## 语法
 
@@ -18,10 +18,10 @@ public Html(
 
 
 #### 参数
-&nbsp;<dl><dt>kind</dt><dd>Type: <a href="T_Cyjb_Markdown_MarkdownKind">Cyjb.Markdown.MarkdownKind</a><br />HTML 节点类型。</dd><dt>content</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">System.String</a><br />HTML 节点完整文本。</dd><dt>span (Optional)</dt><dd>Type: <a href="https://github.com/CYJB/Cyjb/wiki/T_Cyjb_Text_TextSpan" target="_blank" rel="noopener noreferrer">Cyjb.Text.TextSpan</a><br />文本的范围。</dd></dl>
+&nbsp;<dl><dt>kind</dt><dd>Type: <a href="T_Cyjb_Markdown_Syntax_MarkdownKind">Cyjb.Markdown.Syntax.MarkdownKind</a><br />HTML 节点类型。</dd><dt>content</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">System.String</a><br />HTML 节点完整文本。</dd><dt>span (Optional)</dt><dd>Type: <a href="https://github.com/CYJB/Cyjb/wiki/T_Cyjb_Text_TextSpan" target="_blank" rel="noopener noreferrer">Cyjb.Text.TextSpan</a><br />文本的范围。</dd></dl>
 
 ## Exceptions
-&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*kind* 不是 <a href="T_Cyjb_Markdown_MarkdownKind">HtmlStartTag</a>、<a href="T_Cyjb_Markdown_MarkdownKind">HtmlEndTag</a>、 <a href="T_Cyjb_Markdown_MarkdownKind">HtmlComment</a>、<a href="T_Cyjb_Markdown_MarkdownKind">HtmlCData</a>、 <a href="T_Cyjb_Markdown_MarkdownKind">HtmlDeclaration</a> 或 <a href="T_Cyjb_Markdown_MarkdownKind">HtmlProcessing</a> 之一。</td></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*content* 为 `null`。</td></tr></table>
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*kind* 不是 <a href="T_Cyjb_Markdown_Syntax_MarkdownKind">HtmlStartTag</a>、<a href="T_Cyjb_Markdown_Syntax_MarkdownKind">HtmlEndTag</a>、 <a href="T_Cyjb_Markdown_Syntax_MarkdownKind">HtmlComment</a>、<a href="T_Cyjb_Markdown_Syntax_MarkdownKind">HtmlCData</a>、 <a href="T_Cyjb_Markdown_Syntax_MarkdownKind">HtmlDeclaration</a> 或 <a href="T_Cyjb_Markdown_Syntax_MarkdownKind">HtmlProcessing</a> 之一。</td></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*content* 为 `null`。</td></tr></table>
 
 ## 参见
 

@@ -3,7 +3,7 @@
 
 获取最后一个子节点，如果不存在则返回 `null`。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Markdown_Syntax">Cyjb.Markdown.Syntax</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Markdown_Syntax">Cyjb.Markdown.Syntax</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.2+f073417ab111e884603147b5dc42e8ccc863a984
 
 ## 语法
 
@@ -17,7 +17,7 @@ public virtual ListItem? LastChild { get; }
 Type: <a href="T_Cyjb_Markdown_Syntax_ListItem">ListItem</a>
 
 #### 实现
-<a href="P_Cyjb_Markdown_Node_LastChild">Node.LastChild</a><br />
+<a href="P_Cyjb_Markdown_Syntax_Node_LastChild">Node.LastChild</a><br />
 
 ## 参见
 

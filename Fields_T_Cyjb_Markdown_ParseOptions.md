@@ -14,4 +14,4 @@ CommonMark 的解析选项。</td></tr><tr><td>![公共字段](media/pubfield.gi
 
 
 #### Reference
-<a href="T_Cyjb_Markdown_ParseOptions">ParseOptions 类</a><br /><a href="N_Cyjb_Markdown">Cyjb.Markdown 命名空间</a><br />
+<a href="T_Cyjb_Markdown_ParseOptions">ParseOptions 结构</a><br /><a href="N_Cyjb_Markdown">Cyjb.Markdown 命名空间</a><br />

@@ -21,16 +21,26 @@ Creates a shallow copy of the current <a href="https://docs.microsoft.com/dotnet
 Returns a string that represents the current object.
  (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_Visit">Visit</a></td><td>
 访问指定的 Markdown 节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitBlockquote">VisitBlockquote</a></td><td>
+访问指定的引用节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitBreak">VisitBreak</a></td><td>
 访问指定的换行节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitCodeBlock">VisitCodeBlock</a></td><td>
 访问指定的代码块节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitCodeSpan">VisitCodeSpan</a></td><td>
 访问指定的行内代码段节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitCustomContainer">VisitCustomContainer</a></td><td>
+访问指定的自定义容器节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitDocument">VisitDocument</a></td><td>
 访问指定的文档节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitEmoji">VisitEmoji</a></td><td>
+访问指定的表情符号节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitEmphasis">VisitEmphasis</a></td><td>
 访问指定的强调节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitFootnote">VisitFootnote</a></td><td>
+访问指定的脚注节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitFootnoteRef">VisitFootnoteRef</a></td><td>
+访问指定的脚注引用节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitHeading">VisitHeading</a></td><td>
 访问指定的标题节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitHtml">VisitHtml</a></td><td>
@@ -47,14 +57,22 @@ Returns a string that represents the current object.
 访问指定的列表项节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitLiteral">VisitLiteral</a></td><td>
 访问指定的文本节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitMathBlock">VisitMathBlock</a></td><td>
+访问指定的数学公式块节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitMathSpan">VisitMathSpan</a></td><td>
+访问指定的行内数学公式节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitParagraph">VisitParagraph</a></td><td>
 访问指定的段落节点。
- (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitQuote">VisitQuote</a></td><td>
-访问指定的引用节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitStrikethrough">VisitStrikethrough</a></td><td>
 访问指定的删除节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitStrong">VisitStrong</a></td><td>
 访问指定的加粗节点。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitTable">VisitTable</a></td><td>
+访问指定的表格。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitTableCell">VisitTableCell</a></td><td>
+访问指定的表格单元格。
+ (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitTableRow">VisitTableRow</a></td><td>
+访问指定的表格行。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Markdown_SyntaxVisitor_VisitThematicBreak">VisitThematicBreak</a></td><td>
 访问指定的分割线节点。
  (继承自 <a href="T_Cyjb_Markdown_SyntaxVisitor">SyntaxVisitor</a>。)</td></tr></table>&nbsp;

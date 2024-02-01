@@ -3,7 +3,7 @@
 
 提供默认的访问行为。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Markdown">Cyjb.Markdown</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Markdown">Cyjb.Markdown</a><br />**Assembly:**&nbsp;Cyjb.Markdown (in Cyjb.Markdown.dll) Version: 1.0.2+f073417ab111e884603147b5dc42e8ccc863a984
 
 ## 语法
 
@@ -16,7 +16,7 @@ public virtual void DefaultVisit(
 
 
 #### 参数
-&nbsp;<dl><dt>node</dt><dd>Type: <a href="T_Cyjb_Markdown_Node">Cyjb.Markdown.Node</a><br />要访问的节点。</dd></dl>
+&nbsp;<dl><dt>node</dt><dd>Type: <a href="T_Cyjb_Markdown_Syntax_Node">Cyjb.Markdown.Syntax.Node</a><br />要访问的节点。</dd></dl>
 
 ## 参见
 
